@@ -6,3 +6,4 @@
 - 2025-01-09: Sketched the webcam processing flow.
 - 2025-01-13: Added output saving notes for annotated frames.
 - 2025-01-17: Recorded confidence filtering in the CLI.
+- 2025-01-21: Added YOLO preset selection guidance.
