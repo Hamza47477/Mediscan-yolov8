@@ -18,3 +18,6 @@ Useful flags:
 - `--classes` to restrict detection to specific class ids
 - `--output` to save annotated results
 
+
+## January notes
+- The project supports image and webcam sources.
