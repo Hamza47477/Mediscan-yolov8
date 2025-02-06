@@ -21,3 +21,4 @@ Useful flags:
 
 ## January notes
 - The project supports image and webcam sources.
+- Image mode prints the detection results and can save an annotated output image.
