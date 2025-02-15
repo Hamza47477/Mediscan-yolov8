@@ -10,3 +10,4 @@
 - 2025-01-26: Added class-id filtering notes.
 - 2025-02-03: Added a small import smoke-check script.
 - 2025-02-09: Documented the webcam window and quit control.
+- 2025-02-15: Exported the package version from `medscan.__init__`.
