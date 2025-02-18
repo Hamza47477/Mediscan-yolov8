@@ -23,3 +23,6 @@ Useful flags:
 - The project supports image and webcam sources.
 - Image mode prints the detection results and can save an annotated output image.
 - Webcam mode opens a stream and closes with the `q` key.
+
+## Troubleshooting
+- Install dependencies before running the demo.
