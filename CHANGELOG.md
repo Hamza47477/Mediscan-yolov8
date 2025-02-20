@@ -11,3 +11,4 @@
 - 2025-02-03: Added a small import smoke-check script.
 - 2025-02-09: Documented the webcam window and quit control.
 - 2025-02-15: Exported the package version from `medscan.__init__`.
+- 2025-02-20: Refined the smoke-check script output.
