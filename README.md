@@ -26,3 +26,4 @@ Useful flags:
 
 ## Troubleshooting
 - Install dependencies before running the demo.
+- `scripts/smoke_check.py` verifies the package imports cleanly.
