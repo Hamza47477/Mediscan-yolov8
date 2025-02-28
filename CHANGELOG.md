@@ -13,3 +13,4 @@
 - 2025-02-15: Exported the package version from `medscan.__init__`.
 - 2025-02-20: Refined the smoke-check script output.
 - 2025-02-26: Prepared release notes for the final snapshot.
+- 2025-02-28: Finalized the MediScan portfolio snapshot.
